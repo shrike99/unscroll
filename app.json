@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Unscroll",
+    "slug": "unscroll",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourname.unscroll",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Lets you take photos and videos to post on Instagram.",
+        "NSPhotoLibraryUsageDescription": "Lets you choose photos and videos to post on Instagram.",
+        "NSMicrophoneUsageDescription": "Lets you record video with sound to post on Instagram."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#6A5AE0",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-audio",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 160,
+          "resizeMode": "contain",
+          "backgroundColor": "#6A5AE0",
+          "dark": {
+            "image": "./assets/splash-icon.png",
+            "backgroundColor": "#16161A"
+          }
+        }
+      ]
+    ]
+  }
+}
